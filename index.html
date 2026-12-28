@@ -37,7 +37,10 @@ footer{padding:88px 20px 32px;display:grid;gap:44px}
 footer .c a{font:300 clamp(34px,6.5vw,84px)/1 Imbue,serif}
 footer .more a{display:block;width:fit-content;font-size:clamp(26px,3.6vw,48px);line-height:1.15;padding:9px 0}
 .note{border-top:1px solid #131c2c55;padding-top:20px;font-size:16px;max-width:70ch}
+.dir{padding:72px 20px 96px;display:grid;gap:28px}.dir h2{margin-bottom:8px}.dir>p{margin:0;max-width:36ch}.dir figcaption{max-width:30ch}
+@media(max-width:420px){header nav{gap:14px}header{font-size:16px}}
 @media(min-width:800px){
+.dir{padding:130px 40px 150px;grid-template-columns:repeat(12,1fr);gap:56px 24px;align-items:end}.dir h2{grid-column:1/8;margin:0}.dir>p{grid-column:9/13}.dir figure:nth-of-type(1){grid-column:1/6}.dir figure:nth-of-type(2){grid-column:6/10}.dir figure:nth-of-type(3){grid-column:10/13}
 footer{grid-template-columns:7fr 5fr}.note{grid-column:1/-1}
 header{padding:18px 40px}.hero div{left:40px;right:40px;bottom:36px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
 .hero img{left:auto;right:0;width:58%;object-position:50% 70%}.hero:after{background:linear-gradient(90deg,#131c2c 42%,#131c2c00 62%),linear-gradient(#131c2c99,#131c2c00 20%)}
@@ -50,7 +53,7 @@ h1{font-size:min(31vw,62vh)}.hero p{padding-bottom:12px;flex:0 0 250px}
 footer{padding:140px 40px 40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header><a href="#top">Your name</a><nav aria-label="Main"><a href="#work">Work</a><a href="#coat">Process</a><a href="#contact">Contact</a></nav></header>
+<header><a href="#top">Your name</a><nav aria-label="Main"><a href="#work">Work</a><a href="#direction">Direction</a><a href="#coat">Process</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
 <section class="hero"><img src="img/stitch.webp" alt="Shoulder and lapel of an ink-blue wool coat with white basting stitches and one loose thread" fetchpriority="high"><div><h1>Undone</h1><p>Three pieces finished with the basting thread left in.</p></div></section>
 <section class="looks" id="work" aria-label="The collection">
@@ -59,6 +62,10 @@ footer{padding:140px 40px 40px}}
 <figure class="l3"><img loading="lazy" src="img/skirt.webp" srcset="img/skirt-s.webp 640w,img/skirt.webp 896w" sizes="(min-width:800px) 38vw,80vw" width="896" height="1200" alt="Long madder red silk skirt with a raw hem on a dress form"><figcaption><b>Skirt</b>Madder red silk, cut on the bias, hem left raw.</figcaption></figure>
 </section>
 <section class="say"><img loading="lazy" src="img/silk.webp" alt="Folds of madder red silk crossed by a line of white stitches with a needle at the end"><p>I stop while you can still see the hand in it.</p></section>
+<section class="dir" id="direction"><h2>Creative direction</h2><p>One idea runs through the clothes, the room and the pictures: leave the evidence in. Window light, bare plaster, worn wood, no model.</p>
+<figure><img loading="lazy" src="img/tacking.webp" width="928" height="1152" alt="Folded calico with rows of tacking stitches beside a wooden ruler on a dark table"><figcaption>The table as it was left. Ruler, needle and thread stay in the frame.</figcaption></figure>
+<figure><img loading="lazy" src="img/hem.webp" width="928" height="1152" alt="Raw, fraying hem of a madder red skirt above pale floorboards"><figcaption>One strong colour in a pale room.</figcaption></figure>
+<figure><img loading="lazy" src="img/pleats.webp" width="928" height="1152" alt="Bone white pleats at a waistband, one thread hanging loose"><figcaption>Close enough to see which pleats are tacked.</figcaption></figure></section>
 <section class="make" id="coat"><h2>One coat, from paper to wool</h2><p>Four stages of the same piece, in the order they happened.</p>
 <ol class="steps"><svg class="th" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse"><path id="mp"/></mask></defs><path id="tp" stroke-dasharray="16 11" mask="url(#m)"/></svg>
 <li class="s1"><img loading="lazy" src="img/pattern.webp" srcset="img/pattern-s.webp 640w,img/pattern.webp 1264w" sizes="(min-width:800px) 56vw,76vw" width="1264" height="848" alt="Brown paper pattern pieces, shears and chalk on ink-blue wool"><p>The pattern in brown paper: back, sleeve and collar, chalked onto the wool.</p></li>
@@ -67,7 +74,7 @@ footer{padding:140px 40px 40px}}
 <li class="s4"><img loading="lazy" src="img/coat.webp" srcset="img/coat-s.webp 640w,img/coat.webp 896w" sizes="(min-width:800px) 40vw,76vw" width="896" height="1200" alt="The finished coat on a dress form"><p>The finished coat, thread and all.</p></li></ol></section>
 </main>
 <footer id="contact"><div class="c"><h2>Contact</h2><p>For commissions, press and studio visits.</p><a href="mailto:muhammadwork7073@gmail.com">you@yourname.com</a></div>
-<div class="c more"><h2>Easy to change yourself</h2><p style="margin-top:.9em">This page also exists as a real Framer site. In your own copy you click a text or a picture and change it there.</p><a href="https://different-guests-459178.framer.app/">Open the Framer version</a><a href="https://muhammadkhan7073.github.io/fashion-three-looks-sample/">One collection, three looks</a></div>
+<div class="c more"><h2>Easy to change yourself</h2><p style="margin-top:1.9rem">This page also exists as a real Framer site. In your own copy you click a text or a picture and change it there.</p><a href="https://different-guests-459178.framer.app/">Open the Framer version</a><a href="https://muhammadkhan7073.github.io/fashion-three-looks-sample/">One collection, three looks</a></div>
 <p class="note">Sample site designed by Muhammad Khan. The collection is invented and the pictures are AI illustrations; your own work and words go in their place. The mail link above reaches me.</p></footer>
 <script>
 const ol=document.querySelector('.steps'),tp=document.getElementById('tp'),mp=document.getElementById('mp');let len=0;
