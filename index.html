@@ -35,8 +35,10 @@ svg.th{position:absolute;z-index:0;inset:0;width:100%;height:100%;overflow:visib
 svg.th path{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
 footer{padding:88px 20px 32px;display:grid;gap:44px}
 footer .c a{font:300 clamp(34px,6.5vw,84px)/1 Imbue,serif}
+footer .more a{display:block;width:fit-content;font-size:clamp(26px,3.6vw,48px);line-height:1.15;padding:9px 0}
 .note{border-top:1px solid #131c2c55;padding-top:20px;font-size:16px;max-width:70ch}
 @media(min-width:800px){
+footer{grid-template-columns:7fr 5fr}.note{grid-column:1/-1}
 header{padding:18px 40px}.hero div{left:40px;right:40px;bottom:36px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
 .hero img{left:auto;right:0;width:58%;object-position:50% 70%}.hero:after{background:linear-gradient(90deg,#131c2c 42%,#131c2c00 62%),linear-gradient(#131c2c99,#131c2c00 20%)}
 h1{font-size:min(31vw,62vh)}.hero p{padding-bottom:12px;flex:0 0 250px}
@@ -65,6 +67,7 @@ footer{padding:140px 40px 40px}}
 <li class="s4"><img loading="lazy" src="img/coat.webp" srcset="img/coat-s.webp 640w,img/coat.webp 896w" sizes="(min-width:800px) 40vw,76vw" width="896" height="1200" alt="The finished coat on a dress form"><p>The finished coat, thread and all.</p></li></ol></section>
 </main>
 <footer id="contact"><div class="c"><h2>Contact</h2><p>For commissions, press and studio visits.</p><a href="mailto:muhammadwork7073@gmail.com">you@yourname.com</a></div>
+<div class="c more"><h2>See more of it</h2><a href="https://different-guests-459178.framer.app/">The same idea, built in Framer</a><a href="https://muhammadkhan7073.github.io/fashion-three-looks-sample/">One collection, three looks</a></div>
 <p class="note">Sample site designed by Muhammad Khan. The collection is invented and the pictures are AI illustrations; your own work and words go in their place. The mail link above reaches me.</p></footer>
 <script>
 const ol=document.querySelector('.steps'),tp=document.getElementById('tp'),mp=document.getElementById('mp');let len=0;
